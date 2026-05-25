@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/apardawala/toon-validation-guide/schemas/integer-vs-number.schema.json",
+  "title": "IntegerVsNumber",
+  "description": "Drives the integer/number empirical matrix. Each variant validates 'count: 42' (should accept) and would-reject 'count: 3.14' under integer-style rules.",
+  "$defs": {
+    "countAsInteger": {
+      "type": "integer"
+    },
+    "countAsNumberMultipleOf1": {
+      "type": "number",
+      "multipleOf": 1
+    },
+    "countAsIntegerOrNumber": {
+      "type": ["integer", "number"]
+    },
+    "ratioAsNumber": {
+      "type": "number"
+    }
+  },
+  "type": "object",
+  "properties": {
+    "count": { "$ref": "#/$defs/countAsInteger" },
+    "ratio": { "$ref": "#/$defs/ratioAsNumber" }
+  },
+  "required": ["count", "ratio"],
+  "additionalProperties": false
+}

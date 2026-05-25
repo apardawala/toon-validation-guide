@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/apardawala/toon-validation-guide/schemas/nested-optional.schema.json",
+  "title": "NestedOptional",
+  "type": "object",
+  "properties": {
+    "profile": {
+      "type": "object",
+      "properties": {
+        "name":   { "type": "string", "minLength": 1 },
+        "status": { "enum": ["active", "inactive", "pending"] },
+        "bio":    { "type": "string" }
+      },
+      "required": ["name", "status"],
+      "additionalProperties": false
+    },
+    "preferences": {
+      "type": "object",
+      "properties": {
+        "theme":    { "enum": ["light", "dark", "auto"] },
+        "language": { "type": "string", "pattern": "^[a-z]{2}(-[A-Z]{2})?$" }
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": ["profile"],
+  "additionalProperties": false
+}

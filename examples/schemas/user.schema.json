@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/apardawala/toon-validation-guide/schemas/user.schema.json",
+  "title": "User",
+  "type": "object",
+  "properties": {
+    "name":   { "type": "string", "minLength": 1 },
+    "active": { "type": "boolean" }
+  },
+  "required": ["name", "active"],
+  "additionalProperties": false
+}

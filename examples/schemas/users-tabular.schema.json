@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/apardawala/toon-validation-guide/schemas/users-tabular.schema.json",
+  "title": "UsersTabular",
+  "type": "object",
+  "properties": {
+    "users": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id":   { "type": "integer", "minimum": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "role": { "enum": ["admin", "user"] }
+        },
+        "required": ["id", "name", "role"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["users"],
+  "additionalProperties": false
+}

@@ -1,0 +1,4 @@
+users[3]{id,name,role}:
+  1,Ada,admin
+  2,Linus,user
+  3,Grace,admin

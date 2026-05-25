@@ -1,0 +1,8 @@
+node_modules/
+target/
+__pycache__/
+.DS_Store
+*.lock
+!Cargo.lock
+.env
+dist/

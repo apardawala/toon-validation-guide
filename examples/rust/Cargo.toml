@@ -1,0 +1,12 @@
+[package]
+name = "toon-validation-examples"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+toon-format = "0.4"
+jsonschema = { version = "0.46", default-features = false, features = ["resolve-file"] }
+serde_json = "1"
+
+[dev-dependencies]
